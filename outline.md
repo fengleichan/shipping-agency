@@ -23,8 +23,8 @@ The Chinese side will bring vessel resources from China to Freetown Port, while 
 ## 四、利润分配比例
 
 - 国内代理：30%
-- 齐鲁建设 / QLC：30%
-- AFRILOG 本地公司：40%
+- 齐鲁建设 / QLC：35%
+- AFRILOG 本地公司：35%
 
 建议正式协议中明确：可分配利润为季度内所有合作船舶收入，扣除港口费用、本地运营成本、代理费用、税费及三方确认成本后的季度净利润。
 
@@ -63,7 +63,7 @@ The Chinese side will bring vessel resources from China to Freetown Port, while 
 5. 船舶抵港后 AFRILOG 执行本地运营。
 6. 完成服务后按单船核算收入、成本、费用和运营结果。
 7. 每季度汇总全部合作船舶的可分配净利润。
-8. 按 30% / 30% / 40% 进行季度利润分成，并每月复盘船舶数量和运营问题。
+8. 按 30% / 35% / 35% 进行季度利润分成，并每月复盘船舶数量和运营问题。
 
 ## 七、管理机制
 
